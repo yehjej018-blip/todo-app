@@ -4,7 +4,7 @@
  * дальше отдаём из кэша и тихо обновляем его в фоне (stale-while-revalidate).
  * При изменении файлов достаточно поднять версию CACHE.
  */
-const CACHE = 'todo-v5';
+const CACHE = 'todo-v6';
 const ASSETS = [
   './',
   './index.html',
